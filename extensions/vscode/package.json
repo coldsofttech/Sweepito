@@ -499,13 +499,13 @@
     "vscode:prepublish": "node esbuild.mjs --production"
   },
   "dependencies": {
-    "ignore": "^7.0.0",
+    "ignore": "^7.0.16",
     "smol-toml": "^1.3.0"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@types/node": "^26.6.6",
-    "@types/vscode": "1.90.0",
+    "@types/vscode": "1.146.0",
     "@vscode/test-cli": "^0.0.15",
     "@vscode/test-electron": "^3.1.0",
     "@vscode/vsce": "^4.1.0",
@@ -514,7 +514,7 @@
     "globals": "^17.14.0",
     "prettier": "^3.10.1",
     "typescript": "^7.0.2",
-    "vitest": "^5.1.0"
+    "vitest": "^5.1.1"
   },
   "overrides": {
     "mocha": "^12.0.3"
